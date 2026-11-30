@@ -1,0 +1,106 @@
+/* Remove square GTK window & CSD shadow artifacts */
+window,
+window.background,
+decoration {
+    background-color: transparent;
+    box-shadow: none;
+    border: none;
+}
+
+/* Window & Main Container */
+.app {
+    background-color: rgba(11, 37, 82, 0.95);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 14px;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.45);
+    margin: 28px;
+}
+
+/* Search Input Area */
+.input {
+    color: #f8fafc;
+    caret-color: #fdc626;
+    font-size: 20px;
+    font-weight: 400;
+    padding: 4px 0;
+}
+
+.input *:selected,
+.input *:focus,
+*:selected:focus {
+    background-color: rgba(56, 189, 248, 0.35);
+    color: #ffffff;
+}
+
+/* Preferences Gear Icon */
+.prefs-btn {
+    opacity: 0.6;
+    border-radius: 8px;
+}
+
+.prefs-btn:hover {
+    opacity: 1;
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Results Container & Divider */
+.result-box {
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    margin-top: 6px;
+    padding-top: 6px;
+}
+
+/* Individual Result Items */
+.item-frame {
+    border-radius: 9px;
+    margin: 2px 6px;
+    padding: 4px 8px;
+    transition: background-color 120ms ease;
+}
+
+.item-frame:hover {
+    background-color: rgba(253,198,38, 1);
+}
+
+/* Selected Result Item */
+.selected.item-box {
+    background-color: rgba(253, 198, 38, 0.88);
+    border-radius: 9px;
+    border-left: 1px solid rgba(11, 37, 82, 0.95);
+    border-right: 1px solid rgba(11, 37, 82, 0.95);
+}
+
+.selected.item-box .item-text,
+.selected.item-box .item-name {
+    color: #0b2552;
+}
+
+/* Item Text & Subtext */
+.item-name {
+    color: #f1f5f9;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.item-descr {
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+.selected.item-box .item-descr {
+    color: #1e293b;
+}
+
+/* Keyboard Shortcut Badges (Alt+1, Alt+2, etc.) */
+.item-shortcut {
+    color: #fdc626;
+    font-size: 14px;
+    background-color: rgba(255, 255, 255, 0.06);
+    border-radius: 5px;
+    padding: 2px 6px;
+}
+
+.selected.item-box .item-shortcut {
+    color: #fdc626;
+    background-color: rgba(11, 37, 82, 0.92);
+}
